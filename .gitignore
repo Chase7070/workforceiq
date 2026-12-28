@@ -1,0 +1,13 @@
+bin/
+obj/
+node_modules/
+.next*/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env.local
+.DS_Store
+.codex-home/
+.env
+reports/*/*
+!reports/*/*_ZH.md

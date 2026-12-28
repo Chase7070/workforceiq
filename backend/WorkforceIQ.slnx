@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WorkforceIQ.Api/WorkforceIQ.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WorkforceIQ.Tests/WorkforceIQ.Tests.csproj" />
+  </Folder>
+</Solution>
